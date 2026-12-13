@@ -1,2 +1,1 @@
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=LoveGmod&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=LoveGmod&show_icons=true&include_all_commits=true&theme=dark_github)<br>
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=LoveGmod&layout=compact&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=LoveGmod&layout=compact&langs_count=4&theme=dark_github)
+dev
